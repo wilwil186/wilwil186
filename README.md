@@ -6,7 +6,7 @@ Me interesan el machine learning aplicado, los sistemas con LLM y las herramient
 
 *Mathematician and data scientist based in Bogotá. I work on data quality and AI, and build ML and LLM-based tools.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/wilson-eduardo-jerez-hern%C3%A1ndez-833858206)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/wilson-eduardo-jerez-hernandez-833858206/)
 
 ## Proyectos destacados
 
