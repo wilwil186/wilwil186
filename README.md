@@ -18,7 +18,7 @@ Me interesan el machine learning aplicado, los sistemas con LLM y las herramient
 | **[Próximo pedido digital](https://github.com/wilwil186/next-digital-order-eb2b)** | Ordena clientes según la probabilidad de que su próximo pedido sea digital. El 10 % mejor puntuado rinde 1,55 veces más que una selección al azar. | Python, regresión logística |
 | **[mini-apps](https://github.com/wilwil186/mini-apps)** | Aplicaciones de escritorio para Linux: reproductor de música, indicador de criptomonedas y control de inactividad. | Python, GTK, systemd |
 
-También publiqué mi [trabajo de grado](https://github.com/wilwil186/TG), sobre NLP aplicado a comentarios de clientes, y mis [notas de estadística computacional](https://github.com/wilwil186/Estadistica_computacional).
+También publiqué mi [trabajo de grado](https://github.com/wilwil186/estudios/tree/main/trabajo-de-grado), sobre NLP aplicado a comentarios de clientes, y mis [notas de estadística computacional](https://github.com/wilwil186/estudios/tree/main/estadistica-computacional).
 
 ## Herramientas
 
